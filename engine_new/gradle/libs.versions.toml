@@ -1,0 +1,9 @@
+[versions]
+annotations = "26.1.0"
+asm = "9.9.1"
+junit = "4.13.2"
+
+[libraries]
+annotations = { module = "org.jetbrains:annotations", version.ref = "annotations" }
+asm = { module = "org.ow2.asm:asm", version.ref = "asm" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
